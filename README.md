@@ -11,7 +11,6 @@
   MCS @ Illinois Institute of Technology · Chicago, IL
   
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-singh136/)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://rohan-singh-rajendra-singh.vercel.app/)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:rrajendrasingh@hawk.illinoistech.edu)
   
 </div>
